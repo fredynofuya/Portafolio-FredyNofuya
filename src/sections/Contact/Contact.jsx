@@ -5,7 +5,7 @@ import useIntersectionObserver from '../../hooks/useIntersectionObserver.js';
 import styles from './Contact.module.css';
 
 const GITHUB_URL = 'https://github.com/FredyNofuya';
-const EMAIL = 'fredynofuya@udea.edu.co';
+const EMAIL = 'fredy.nofuya@udea.edu.co';
 const LINKEDIN_URL = 'https://www.linkedin.com/in/fredynofuya/'; // Set to a URL string once available
 
 const GitHubIcon = () => (
