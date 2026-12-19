@@ -50,7 +50,7 @@ function Navbar() {
       <div className={styles.inner}>
         {/* Logo */}
         <a href="#inicio" className={styles.logo} aria-label="Ir al inicio">
-          FAN
+          FANG
         </a>
 
         {/* Desktop nav links */}
