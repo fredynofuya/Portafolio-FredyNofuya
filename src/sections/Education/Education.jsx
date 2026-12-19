@@ -5,19 +5,19 @@ import styles from './Education.module.css';
 
 const educationData = [
   {
-    institution: 'Universidad de Antioquia (UdeA)',
-    degree: 'Ingeniería Biomédica (Bioingeniería)',
-    year: 'Egreso esperado: 2025',
+    institution: 'Universidad de Antioquia',
+    degree: 'Bioingeniero',
+    year: '2025',
   },
   {
-    institution: 'SENA',
-    degree: 'Técnico en Análisis y Desarrollo de Software',
-    year: 'Egreso esperado: 2026',
+    institution: 'Servicio Nacional de Aprendizaje SENA',
+    degree: 'Técnico procesamiento de pruebas de software',
+    year: '2026',
   },
   {
-    institution: 'Inglés B2',
-    degree: 'Nivel certificado — Autoaprendizaje',
-    year: 'En curso',
+    institution: 'Institución Educativa PIO XII',
+    degree: 'Bachiller',
+    year: '2011',
   },
 ];
 
