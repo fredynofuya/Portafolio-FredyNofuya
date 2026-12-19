@@ -1,0 +1,21 @@
+.links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--color-text-secondary);
+  border-radius: var(--radius-md);
+  transition: color var(--transition-base), transform var(--transition-base);
+}
+
+.link:hover {
+  color: var(--color-accent-primary);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,229 @@
+/* ───────────────────────────────────────────
+   Hero Section
+─────────────────────────────────────────── */
+.hero {
+  position: relative;
+  min-height: calc(100vh - var(--navbar-height));
+  padding-top: var(--navbar-height);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* SVG decorative layer sits behind all content */
+.decoration {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Centered max-width wrapper */
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-16) var(--space-6);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-12);
+  align-items: center;
+}
+
+/* ── Text Column ── */
+.textColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.name {
+  font-family: var(--font-heading);
+  font-size: var(--text-5xl);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+  /* Subtle accent gradient on name */
+  background: linear-gradient(
+    135deg,
+    var(--color-text-primary) 60%,
+    var(--color-accent-primary) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}
+
+.description {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  max-width: 540px;
+}
+
+/* ── CTA Buttons ── */
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+/* Shared button base — overrides the global inline-flex on <a> */
+.btnPrimary,
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3) var(--space-8);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: filter var(--transition-base), background-color var(--transition-base),
+    color var(--transition-base);
+  min-height: 44px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Solid primary button */
+.btnPrimary {
+  background-color: var(--color-accent-primary);
+  color: #0B1120;
+  border: 2px solid var(--color-accent-primary);
+}
+
+.btnPrimary:hover,
+.btnPrimary:focus-visible {
+  filter: brightness(1.15);
+}
+
+/* Outlined button */
+.btnOutline {
+  background-color: transparent;
+  color: var(--color-accent-primary);
+  border: 2px solid var(--color-accent-primary);
+}
+
+.btnOutline:hover,
+.btnOutline:focus-visible {
+  background-color: var(--color-accent-primary);
+  color: #0B1120;
+}
+
+/* ── Photo Column ── */
+.photoColumn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photoFrame {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: var(--radius-full);
+  /* Accent ring with a 4 px gap between frame and ring */
+  outline: 2px solid var(--color-accent-primary);
+  outline-offset: 6px;
+  /* Subtle glow */
+  box-shadow:
+    0 0 0 6px rgba(22, 184, 196, 0.08),
+    var(--shadow-card);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-full);
+  display: block;
+}
+
+/* Gradient placeholder when no photo is available */
+.photoPlaceholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    var(--color-bg-elevated) 0%,
+    rgba(22, 184, 196, 0.25) 50%,
+    rgba(59, 130, 246, 0.2) 100%
+  );
+  border-radius: var(--radius-full);
+}
+
+/* ── Responsive ── */
+
+/* Large desktop: columns stay equal, just tighten max photo size */
+@media (max-width: 1279px) {
+  .name {
+    font-size: var(--text-4xl);
+  }
+}
+
+/* Tablet landscape (1024–1279 px): keep two columns, adjust proportions */
+@media (max-width: 1023px) {
+  .container {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-8);
+    padding: var(--space-12) var(--space-6);
+  }
+
+  .name {
+    font-size: var(--text-3xl);
+  }
+
+  .photoFrame {
+    width: 240px;
+    height: 240px;
+  }
+}
+
+/* Tablet portrait (768–1023 px): single column, centered */
+@media (max-width: 767px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+    padding: var(--space-12) var(--space-4);
+    text-align: center;
+  }
+
+  .textColumn {
+    align-items: center;
+  }
+
+  .description {
+    text-align: left;
+    max-width: 100%;
+  }
+
+  .cta {
+    justify-content: center;
+  }
+
+  .photoColumn {
+    order: -1;
+  }
+
+  .photoFrame {
+    width: 220px;
+    height: 220px;
+  }
+}

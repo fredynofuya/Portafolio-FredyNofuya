@@ -1,0 +1,44 @@
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-20) var(--space-6);
+}
+
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+  margin-top: var(--space-10);
+}
+
+.group {
+  /* intentionally unstyled — heading + chip row stack naturally */
+}
+
+.categoryHeading {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--color-accent-primary);
+  margin-bottom: var(--space-4);
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 1023px) {
+  .container {
+    padding: var(--space-16) var(--space-4);
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: var(--space-12) var(--space-4);
+  }
+}

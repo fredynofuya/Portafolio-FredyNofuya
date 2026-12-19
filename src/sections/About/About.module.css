@@ -1,0 +1,41 @@
+.about {
+  padding: var(--space-20) var(--space-6);
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  margin-top: var(--space-8);
+}
+
+.paragraph {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+}
+
+.paragraph strong {
+  color: var(--color-accent-primary);
+  font-weight: 600;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 1023px) {
+  .about {
+    padding: var(--space-16) var(--space-4);
+  }
+}
+
+@media (max-width: 767px) {
+  .about {
+    padding: var(--space-12) var(--space-4);
+  }
+}
