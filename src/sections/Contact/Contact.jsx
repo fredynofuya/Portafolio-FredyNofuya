@@ -6,7 +6,7 @@ import styles from './Contact.module.css';
 
 const GITHUB_URL = 'https://github.com/FredyNofuya';
 const EMAIL = 'fredynofuya@udea.edu.co.com';
-const LINKEDIN_URL = 'www.linkedin.com/in/fredynofuya'; // Set to a URL string once available
+const LINKEDIN_URL = 'https://www.linkedin.com/in/fredynofuya'; // Set to a URL string once available
 
 const GitHubIcon = () => (
   <svg
