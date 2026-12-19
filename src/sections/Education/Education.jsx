@@ -10,7 +10,7 @@ const educationData = [
     year: '2025',
   },
   {
-    institution: 'Servicio Nacional de Aprendizaje SENA',
+    institution: 'Servicio Nacional de Aprendizaje',
     degree: 'Técnico procesamiento de pruebas de software',
     year: '2026',
   },
