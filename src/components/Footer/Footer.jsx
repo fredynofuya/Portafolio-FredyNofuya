@@ -30,8 +30,8 @@ function Footer() {
     <footer className={styles.footer}>
       <div className={styles.inner}>
         {/* Identity */}
-        <p className={styles.name}>Fredy Alexander Nofuya</p>
-        <p className={styles.subtitle}>Ingeniero Biomédico &amp; Desarrollador de Software</p>
+        <p className={styles.name}>Fredy Alexander Nofuya Garreta</p>
+        <p className={styles.subtitle}>Bioingeniero &amp; Desarrollador de Software</p>
 
         {/* Navigation links */}
         <nav className={styles.nav} aria-label="Navegación del pie de página">
