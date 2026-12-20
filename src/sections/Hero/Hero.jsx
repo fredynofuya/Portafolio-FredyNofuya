@@ -77,7 +77,7 @@ function Hero() {
           <h1 id="hero-heading" className={styles.name}>Fredy Alexander Nofuya Garreta</h1>
 
           <h2 className={styles.title}>
-            Bioengineer &amp; Software Developer
+            Bioengineer &amp; Software Developer &amp; QA
           </h2>
 
           <p className={styles.description}>
