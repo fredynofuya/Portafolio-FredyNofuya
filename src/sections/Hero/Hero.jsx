@@ -5,12 +5,12 @@ import styles from './Hero.module.css';
 // Vite resolves this import at build time, producing a hashed URL that works in production.
 // Place the actual PDF at src/assets/cv/fredy-nofuya-cv.pdf to enable the download.
 import cvFile from '../../assets/cv/fredy-nofuya-cv.pdf';
-
+import df from '../../assets/images/hero-photo.png';
 // Check if the hero photo exists; Vite will throw on unknown assets at build time,
 // so we detect availability at import time with a try/catch via dynamic import would
 // require async — instead we rely on a simple boolean flag controlled here.
 // Since the asset is not present, we render a gradient placeholder div.
-const PHOTO_SRC = 'hero-photo.png'; 
+const PHOTO_SRC =df; 
 
 function HeroDecoration() {
   return (
