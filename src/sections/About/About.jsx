@@ -28,7 +28,7 @@ function About() {
           <p className={styles.paragraph}>
             Cuento con experiencia práctica desarrollando aplicaciones web{' '}
             <strong>full stack</strong> con <strong>React</strong>,{' '}
-            <strong>Node.js</strong> y <strong>Python</strong>, gestión de bases de
+            <strong>SpringBot</strong> y <strong>Java</strong>, gestión de bases de
             datos relacionales y no relacionales, e integración de sistemas{' '}
             <strong>IoT</strong>. He trabajado con{' '}
             <strong>Sumimedical SAS</strong> desarrollando software médico a medida.
