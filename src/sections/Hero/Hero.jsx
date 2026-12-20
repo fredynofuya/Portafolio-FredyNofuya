@@ -10,7 +10,7 @@ import cvFile from '../../assets/cv/fredy-nofuya-cv.pdf';
 // so we detect availability at import time with a try/catch via dynamic import would
 // require async — instead we rely on a simple boolean flag controlled here.
 // Since the asset is not present, we render a gradient placeholder div.
-const PHOTO_SRC = null; // Set to '/src/assets/images/hero-photo.jpg' when available
+const PHOTO_SRC = 'hero-photo.png'; 
 
 function HeroDecoration() {
   return (
