@@ -1,8 +1,8 @@
 export const experience = [
   {
     company: 'Sumimedical SAS',
-    role: 'Desarrollador de Software',
-    period: '2024 – Presente',
+    role: 'Aprendiz bioingeniería',
+    period: '2024',
     activities: [
       'Desarrollo de aplicaciones web para la gestión de equipos médicos y mantenimiento preventivo.',
       'Implementación de módulos de reportería y análisis de datos con Python y PostgreSQL.',
