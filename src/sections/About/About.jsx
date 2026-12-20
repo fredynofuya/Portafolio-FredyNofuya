@@ -20,8 +20,8 @@ function About() {
         <div className={styles.content}>
           <p className={styles.paragraph}>
             Soy <strong>Bioingeniero</strong>, con formación complementaria
-            en procesamiento de pruebas de software <strong>QA</strong> y desarrollo 
-            tecnólogico. 
+            en procesamiento de pruebas de software <strong>QA</strong> y <strong>desarrollo 
+            de software</strong>.
           </p>
 
           <p className={styles.paragraph}>
