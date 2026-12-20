@@ -19,8 +19,7 @@ function About() {
 
         <div className={styles.content}>
           <p className={styles.paragraph}>
-            Soy <strong>Bioingeniero</strong> de la{' '}
-            <strong>Universidad de Antioquia</strong>. Formación complementaria
+            Soy <strong>Bioingeniero</strong>, con formación complementaria
             en procesamiento de pruebas de software <strong>QA</strong> y desarrollo 
             tecnólogico. 
           </p>
