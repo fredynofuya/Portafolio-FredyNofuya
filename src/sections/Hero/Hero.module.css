@@ -201,8 +201,7 @@
   .container {
     grid-template-columns: 1fr;
     gap: var(--space-10);
-    /* padding: var(--space-12) var(--space-4); */
-    padding: 15px;
+    padding: var(--space-12) var(--space-4);
     text-align: center;
   }
 
@@ -221,6 +220,7 @@
 
   .photoColumn {
     order: -1;
+    padding: 15px;
   }
 
   .photoFrame {
