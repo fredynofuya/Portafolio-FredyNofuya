@@ -20,9 +20,9 @@ function About() {
         <div className={styles.content}>
           <p className={styles.paragraph}>
             Soy <strong>Bioingeniero</strong> de la{' '}
-            <strong>Universidad de Antioquia</strong>. Combino mi formación en ciencias de la vida con un
-            profundo interés en el desarrollo de software para crear soluciones que
-            impacten positivamente en la salud y el bienestar.
+            <strong>Universidad de Antioquia</strong>. Formación complementaria
+            en procesamiento de pruebas de software <strong>QA</strong> y desarrollo 
+            tecnólogico. 
           </p>
 
           <p className={styles.paragraph}>
