@@ -74,7 +74,7 @@ function Hero() {
       <div className={styles.container}>
         {/* ── Text Column ── */}
         <div className={styles.textColumn}>
-          <h1 id="hero-heading" className={styles.name}>Fredy Alexander Nofuya Garreta</h1>
+          <h1 id="hero-heading" className={styles.name}>Fredy Nofuya</h1>
 
           <h2 className={styles.title}>
             Bioengineer &amp; Software Developer 
