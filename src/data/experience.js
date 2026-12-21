@@ -4,12 +4,9 @@ export const experience = [
     role: 'Aprendiz bioingeniería',
     period: '2024',
     activities: [
-      'Desarrollo de aplicaciones web para la gestión de equipos médicos y mantenimiento preventivo.',
-      'Implementación de módulos de reportería y análisis de datos con Python y PostgreSQL.',
-      'Integración de APIs REST para la comunicación entre sistemas de inventario y facturación.',
-      'Diseño e implementación de interfaces de usuario con React y Tailwind CSS.',
-      'Automatización de procesos internos mediante scripts Python, reduciendo tiempos de operación.',
-      'Soporte técnico y capacitación al personal en el uso de los sistemas desarrollados.',
+      'Participé en el desarrollo de Habisalud, un software orientado al apoyo de procesos de gestión de tecnología, acreditación y habilitación de servicios de salud.',
+      'Apoyé procesos de tecnovigilancia, capacitación al personal asistencial y actualización de hojas de vida de equipos biomédicos.',
+      'Realicé actividades de mantenimiento y rondas de alistamiento de quirófanos y equipos biomédicos',
     ],
   },
 ];
