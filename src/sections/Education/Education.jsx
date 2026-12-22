@@ -21,6 +21,19 @@ const educationData = [
   },
 ];
 
+const certificacionData = [
+  {
+    institution:'Institución Universitaria ESUMER',
+    degree:'IA Aplicada y Automatización de Procesos con IA Generativa',
+    year:'2026',
+  },
+  {
+    institution:'Facultad de Ingeniería UdeA Ubicua Tcehnology',
+    degree:'Lenguaje de Programación Javascript Componente completo',
+    year:'2026',
+  },
+]
+
 function Education() {
   const sectionRef = useRef(null);
   const isVisible = useIntersectionObserver(sectionRef);
@@ -34,12 +47,24 @@ function Education() {
     >
       <div className={styles.container}>
         <SectionTitle
-          id="education-title"
           title="Educación"
           subtitle="Formación académica y certificaciones"
         />
         <div className={styles.grid}>
           {educationData.map((item, idx) => (
+            <article key={idx} className={styles.card}>
+              <div className={styles.accentBar} aria-hidden="true"></div>
+              <div className={styles.content}>
+                <h3 className={styles.institution}>{item.institution}</h3>
+                <p className={styles.degree}>{item.degree}</p>
+                <span className={styles.year}>{item.year}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+        
+        <div className={styles.grid}>
+          {certificacionData.map((item, idx) => (
             <article key={idx} className={styles.card}>
               <div className={styles.accentBar} aria-hidden="true"></div>
               <div className={styles.content}>
