@@ -96,7 +96,7 @@ function Hero() {
           </div>
 
           <SocialLinks
-            github="https://github.com/FredyAlexander"
+            github="https://github.com/fredynofuya"
             linkedin="https://www.linkedin.com/in/fredynofuya/"
           />
         </div>
