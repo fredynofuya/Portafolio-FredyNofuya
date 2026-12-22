@@ -28,7 +28,7 @@ const certificacionData = [
     year:'2026',
   },
   {
-    institution:'Facultad de Ingeniería UdeA Ubicua Tcehnology',
+    institution:'Facultad de Ingeniería UdeA & Ubicua Technology',
     degree:'Lenguaje de Programación Javascript Componente completo',
     year:'2026',
   },
