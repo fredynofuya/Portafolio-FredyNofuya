@@ -3,7 +3,7 @@ export const projects = [
     id: 'medsoftia',
     name: 'TuCitaYa',
     description:
-      'Plataforma web de gestión de citas médicas especializadas. Permite a consultorios de salud registrar, agendar citas sin cruzamientos y con notificaciones del estado de la cita',
+      'Plataforma web de gestión de citas médicas especializadas. Permite a consultorios de salud registrar, agendar citas sin cruzamientos y con notificaciones.',
     tech: ['React', 'Springbot', 'Rest API', 'MySQL', 'Docker', 'Selenium'],
     features: [
       'Dashboard interactivo para el agendamiento de citas médicas.',
@@ -38,7 +38,6 @@ export const projects = [
       'Transmisión de datos mediante protocolo UART para sensor material particulado.',
       'Transmisión de datos mediante protocolo SPI para sensor termocupla.',
       'Transmisión de datos mediante protocolo I2C para sensor acelerometro.',
-      'Dashboard web con visualización en plataforma Ubidots.',
     ],
     image: null,
     repoUrl: null,
