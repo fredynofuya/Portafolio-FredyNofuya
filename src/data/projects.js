@@ -1,15 +1,15 @@
 export const projects = [
   {
     id: 'medsoftia',
-    name: 'MedSoftIA',
+    name: 'TuCitaYa',
     description:
-      'Plataforma web de gestión para clínicas y centros médicos que integra inteligencia artificial para el análisis predictivo de equipos, optimización de mantenimientos preventivos y generación de reportes automáticos.',
-    tech: ['React', 'Python', 'FastAPI', 'PostgreSQL', 'TensorFlow', 'Docker'],
+      'Plataforma web de gestión de citas médicas especializadas. Permite a consultorios de salud registrar, agendar citas sin cruzamientos y con notificaciones del estado de la cita',
+    tech: ['React', 'Springbot', 'Rest API', 'MySQL', 'Docker', 'Selenium'],
     features: [
-      'Dashboard interactivo con métricas en tiempo real de equipos médicos.',
-      'Módulo de IA para predicción de fallas y mantenimiento preventivo.',
-      'Sistema de reportería automática con exportación a PDF y Excel.',
-      'Gestión de inventario y trazabilidad de equipos por código QR.',
+      'Dashboard interactivo para el agendamiento de citas médicas.',
+      'Notificaciones vía correo para estados de la citas.',
+      'Pruebas automatizadas con selenium para la calidad de software.'
+
     ],
     image: null,
     repoUrl: null,
@@ -18,28 +18,27 @@ export const projects = [
     id: 'habisalud',
     name: 'Habisalud',
     description:
-      'Aplicación móvil y web para el seguimiento de hábitos saludables, con enfoque en pacientes crónicos. Permite a profesionales de salud monitorear remotamente el progreso de sus pacientes mediante alertas y reportes personalizados.',
-    tech: ['React Native', 'Node.js', 'Express', 'MongoDB', 'Firebase', 'AWS'],
+      'Aplicación web para el seguimiento de habilitación de servicios de salud. Permite a profesionales de salud monitorear remotamente el progreso de la habilitación del servicio de salud mediante alertas y reportes personalizados.',
+    tech: ['React', 'Node.js', 'Express', 'Firebase', 'HTML5', 'CSS3'],
     features: [
-      'Registro y seguimiento diario de hábitos: alimentación, ejercicio, medicación y sueño.',
+      'Registro y seguimiento diario de habilitación de servicio de salud: progreso, alertas y estados.',
       'Panel para profesionales de salud con visualización de tendencias y alertas.',
-      'Notificaciones push personalizadas y recordatorios de medicación.',
-      'Integración con dispositivos wearables vía Bluetooth para datos biométricos.',
     ],
     image: null,
     repoUrl: null,
   },
   {
     id: 'iot-biomedical',
-    name: 'Sistema IoT Biomédico',
+    name: 'Sistema IoT',
     description:
-      'Sistema embebido de monitoreo de signos vitales basado en Raspberry Pi y Arduino, con transmisión de datos en tiempo real a un dashboard web. Desarrollado como proyecto de investigación en bioingeniería.',
-    tech: ['Python', 'Arduino', 'Raspberry Pi', 'MQTT', 'React', 'InfluxDB'],
+      'Sistema embebido de monitoreo para sensores basado en Esp32, con transmisión de datos en tiempo real a un dashboard web. Desarrollado como proyecto de investigación en bioingeniería.',
+    tech: ['Micropython', 'Esp32', 'UART', 'SPI', 'I2C', 'Ubidots'],
     features: [
-      'Adquisición en tiempo real de ECG, SpO₂ y temperatura corporal.',
-      'Transmisión de datos mediante protocolo MQTT a broker en la nube.',
-      'Dashboard web con visualización de señales y detección de anomalías.',
-      'Almacenamiento en base de datos de series temporales (InfluxDB) para análisis histórico.',
+      'Adquisición en tiempo real de señales de diferentes sensores.',
+      'Transmisión de datos mediante protocolo UART para sensor material particulado.',
+      'Transmisión de datos mediante protocolo SPI para sensor termocupla.',
+      'Transmisión de datos mediante protocolo I2C para sensor acelerometro.',
+      'Dashboard web con visualización en plataforma Ubidots.',
     ],
     image: null,
     repoUrl: null,
