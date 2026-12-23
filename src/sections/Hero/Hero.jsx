@@ -48,7 +48,8 @@ function HeroDecoration() {
         <path d="M 80 160 L 80 130 L 160 130 L 160 90 L 230 90" />
         <circle cx="80" cy="160" r="4" fill="rgba(216, 237, 239, 0.47)" stroke="none" />
         <circle cx="160" cy="130" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
-        <circle cx="160" cy="90" r="4" fill="rgba(59,130,246,0.4)" stroke="none" />
+        <circle cx="160" cy="90" r="3" fill="rgba(59,130,246,0.4)" stroke="none" />
+        <circle cx="230" cy="90" r="4" fill="rgba(216, 237, 239, 0.47)" stroke="none" />
         <path d="M 1230 650 L 1300 650 L 1300 620 L 1350 620 L 1350 580" />
         <circle cx="1230" cy="650" r="4" fill="rgba(59,130,246,0.4)" stroke="none" />
         <circle cx="1300" cy="650" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />

@@ -31,7 +31,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--space-12);
-  align-items: center;
+  align-items: start;
 }
 
 /* ── Text Column ── */
