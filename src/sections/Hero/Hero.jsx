@@ -5,6 +5,8 @@ import styles from './Hero.module.css';
 
 import cvFile from '../../assets/cv/fredy-nofuya-cv.pdf';
 import df from '../../assets/images/hero-photo.png';
+import credencial1 from '../../assets/images/hero-credencial1.png';
+import credencial2 from '../../assets/images/hero-credencial2.png';
 
 const PHOTO_SRC =df; 
 
@@ -16,6 +18,7 @@ function HeroDecoration() {
       aria-hidden="true"
       focusable="false"
     >
+      
       <defs>
         {/* Cyan radial gradient */}
         <radialGradient id="grad-cyan" cx="30%" cy="40%" r="50%">
@@ -23,7 +26,7 @@ function HeroDecoration() {
           <stop offset="100%" stopColor="#16B8C4" stopOpacity="0" />
         </radialGradient>
         {/* Blue radial gradient */}
-        <radialGradient id="grad-blue" cx="70%" cy="60%" r="50%">
+        <radialGradient id="grad-blue" cx="70%" cy="60%" r="60%">
           <stop offset="0%" stopColor="#3B82F6" stopOpacity="0.12" />
           <stop offset="100%" stopColor="#3B82F6" stopOpacity="0" />
         </radialGradient>
@@ -42,13 +45,15 @@ function HeroDecoration() {
 
       {/* Decorative circuit-like path */}
       <g stroke="rgba(22,184,196,0.25)" strokeWidth="1.5" fill="none">
-        <path d="M 60 120 L 60 80 L 140 80 L 140 40 L 220 40" />
-        <circle cx="60" cy="120" r="4" fill="rgba(22,184,196,0.4)" stroke="none" />
-        <circle cx="140" cy="80" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
-        <circle cx="220" cy="40" r="3" fill="rgba(59,130,246,0.4)" stroke="none" />
-        <path d="M 80 200 L 80 240 L 160 240 L 160 280" />
-        <circle cx="80" cy="200" r="4" fill="rgba(22,184,196,0.4)" stroke="none" />
-        <circle cx="160" cy="240" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
+        <path d="M 80 160 L 80 130 L 160 130 L 160 90 L 230 90" />
+        <circle cx="80" cy="160" r="4" fill="rgba(216, 237, 239, 0.47)" stroke="none" />
+        <circle cx="160" cy="130" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
+        <circle cx="160" cy="90" r="4" fill="rgba(59,130,246,0.4)" stroke="none" />
+        <path d="M 1230 650 L 1300 650 L 1300 620 L 1350 620 L 1350 580" />
+        <circle cx="1230" cy="650" r="4" fill="rgba(59,130,246,0.4)" stroke="none" />
+        <circle cx="1300" cy="650" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
+        <circle cx="1350" cy="620" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
+        <circle cx="1350" cy="580" r="4" fill="rgba(59,130,246,0.4)" stroke="none" />
       </g>
     </svg>
   );
@@ -99,6 +104,22 @@ function Hero() {
             github="https://github.com/fredynofuya"
             linkedin="https://www.linkedin.com/in/fredynofuya/"
           />
+
+          {/* ── Credentials ── */}
+      <div className={styles.credentialsRow} aria-label="Credenciales obtenidas">
+        <img
+          src={credencial1}
+          alt="Credencial Habilidades Digitales – Estudiante Certificado, Universidad de Antioquia"
+          loading="lazy"
+          className={styles.credentialBadge}
+        />
+        <img
+          src={credencial2}
+          alt="Credencial IA Aplicada y Automatización de Procesos con IA Generativa – Esumer, 92 horas"
+          loading="lazy"
+          className={styles.credentialBadge}
+        />
+      </div>
         </div>
 
         {/* ── Photo Column ── */}
@@ -117,6 +138,8 @@ function Hero() {
           </div>
         </div>
       </div>
+
+      
     </section>
   );
 }

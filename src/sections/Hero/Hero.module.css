@@ -169,6 +169,29 @@
   border-radius: var(--radius-full);
 }
 
+/* ── Credentials Row ── */
+.credentialsRow {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-start;
+  gap: var(--space-6);
+}
+
+.credentialBadge {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  opacity: 0.9;
+  transition: transform var(--transition-base), opacity var(--transition-base);
+  filter: drop-shadow(0 4px 12px rgba(22, 184, 196, 0.2));
+}
+
+.credentialBadge:hover {
+  transform: scale(1.08);
+  opacity: 1;
+}
+
 /* ── Responsive ── */
 
 /* Large desktop: columns stay equal, just tighten max photo size */
@@ -226,5 +249,10 @@
   .photoFrame {
     width: 220px;
     height: 220px;
+  }
+
+  .credentialBadge {
+    width: 80px;
+    height: 80px;
   }
 }
