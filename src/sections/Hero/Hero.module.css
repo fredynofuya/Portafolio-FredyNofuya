@@ -128,8 +128,10 @@
 /* ── Photo Column ── */
 .photoColumn {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: var(--space-6);
 }
 
 .photoFrame {
@@ -171,16 +173,15 @@
 
 /* ── Credentials Row ── */
 .credentialsRow {
-  position: relative;
-  z-index: 1;
   display: flex;
-  justify-content: flex-start;
-  gap: var(--space-6);
+  justify-content: center;
+  gap: var(--space-4);
+  flex-direction: row-reverse;
 }
 
 .credentialBadge {
-  width: 90px;
-  height: 90px;
+  width: 80px;
+  height: 80px;
   object-fit: contain;
   opacity: 0.9;
   transition: transform var(--transition-base), opacity var(--transition-base);
@@ -252,7 +253,7 @@
   }
 
   .credentialBadge {
-    width: 80px;
-    height: 80px;
+    width: 70px;
+    height: 70px;
   }
 }

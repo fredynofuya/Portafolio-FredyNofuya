@@ -92,22 +92,6 @@ function Hero() {
             github="https://github.com/fredynofuya"
             linkedin="https://www.linkedin.com/in/fredynofuya/"
           />
-
-          {/* ── Credentials ── */}
-      <div className={styles.credentialsRow} aria-label="Credenciales obtenidas">
-        <img
-          src={credencial1}
-          alt="Credencial Habilidades Digitales – Estudiante Certificado, Universidad de Antioquia"
-          loading="lazy"
-          className={styles.credentialBadge}
-        />
-        <img
-          src={credencial2}
-          alt="Credencial IA Aplicada y Automatización de Procesos con IA Generativa – Esumer, 92 horas"
-          loading="lazy"
-          className={styles.credentialBadge}
-        />
-      </div>
         </div>
 
         {/* ── Photo Column ── */}
@@ -123,6 +107,22 @@ function Hero() {
             ) : (
               <div className={styles.photoPlaceholder} aria-hidden="true" />
             )}
+          </div>
+
+          {/* ── Credentials ── */}
+          <div className={styles.credentialsRow} aria-label="Credenciales obtenidas">
+            <img
+              src={credencial1}
+              alt="Credencial Habilidades Digitales – Estudiante Certificado, Universidad de Antioquia"
+              loading="lazy"
+              className={styles.credentialBadge}
+            />
+            <img
+              src={credencial2}
+              alt="Credencial IA Aplicada y Automatización de Procesos con IA Generativa – Esumer, 92 horas"
+              loading="lazy"
+              className={styles.credentialBadge}
+            />
           </div>
         </div>
       </div>
