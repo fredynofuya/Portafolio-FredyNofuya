@@ -42,22 +42,7 @@ function HeroDecoration() {
       {/* Radial gradient blobs */}
       <rect width="100%" height="100%" fill="url(#grad-cyan)" />
       <rect width="100%" height="100%" fill="url(#grad-blue)" />
-
-      {/* Decorative circuit-like path */}
-      <g stroke="rgba(22,184,196,0.25)" strokeWidth="1.5" fill="none">
-        <path d="M 80 160 L 80 130 L 160 130 L 160 90 L 230 90" />
-        <circle cx="80" cy="160" r="4" fill="rgba(216, 237, 239, 0.47)" stroke="none" />
-        <circle cx="80" cy="130" r="3" fill="rgba(59,130,246,0.4)" stroke="none" />
-        <circle cx="160" cy="130" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
-        <circle cx="160" cy="90" r="3" fill="rgba(59,130,246,0.4)" stroke="none" />
-        <circle cx="230" cy="90" r="4" fill="rgba(216, 237, 239, 0.47)" stroke="none" />
-        <path d="M 1230 650 L 1300 650 L 1300 620 L 1350 620 L 1350 580" />
-        <circle cx="1230" cy="650" r="4" fill="rgba(59,130,246,0.4)" stroke="none" />
-        <circle cx="1300" cy="650" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
-        <circle cx="1300" cy="620" r="3" fill="rgba(216, 237, 239, 0.47)" stroke="none" />
-        <circle cx="1350" cy="620" r="3" fill="rgba(22,184,196,0.3)" stroke="none" />
-        <circle cx="1350" cy="580" r="4" fill="rgba(59,130,246,0.4)" stroke="none" />
-      </g>
+      
     </svg>
   );
 }
