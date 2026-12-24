@@ -127,6 +127,7 @@
 
 /* ── Photo Column ── */
 .photoColumn {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -137,16 +138,124 @@
   width: 300px;
   height: 300px;
   border-radius: var(--radius-full);
-  /* Accent ring with a 4 px gap between frame and ring */
   outline: 2px solid var(--color-accent-primary);
   outline-offset: 6px;
-  /* Subtle glow */
   box-shadow:
     0 0 0 6px rgba(22, 184, 196, 0.08),
     var(--shadow-card);
   overflow: hidden;
   flex-shrink: 0;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease;
 }
+
+.photoFrame:hover {
+  box-shadow:
+    0 0 0 6px rgba(22, 184, 196, 0.18),
+    0 0 28px rgba(22, 184, 196, 0.22),
+    var(--shadow-card);
+}
+
+/* Giro de moneda: 2 vueltas con squish lateral — REMOVED */
+
+/* ── Levitación + partículas ── */
+
+/* Levitación suave hacia arriba con rotación leve */
+@keyframes levitate {
+  0%   { transform: translateY(0) rotate(0deg); }
+  25%  { transform: translateY(-15px) rotate(2deg); }
+  50%  { transform: translateY(-25px) rotate(-1deg); }
+  75%  { transform: translateY(-15px) rotate(1deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+
+/* Pop: escala rápida hacia afuera y regreso */
+@keyframes popBounce {
+  0%   { transform: scale(1); }
+  20%  { transform: scale(1.18); }
+  40%  { transform: scale(0.92); }
+  60%  { transform: scale(1.05); }
+  80%  { transform: scale(0.98); }
+  100% { transform: scale(1); }
+}
+
+/* Ring de luz que se expande */
+@keyframes lightRing {
+  0%   { transform: scale(0.9); opacity: 0.8; }
+  100% { transform: scale(2.5);  opacity: 0;   }
+}
+
+/* Partículas: salen disparadas en direcciones aleatorias */
+@keyframes particle1 { 
+  0%   { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(-80px, -100px) scale(0); opacity: 0; }
+}
+@keyframes particle2 {
+  0%   { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(90px, -90px) scale(0); opacity: 0; }
+}
+@keyframes particle3 {
+  0%   { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(-60px, 110px) scale(0); opacity: 0; }
+}
+@keyframes particle4 {
+  0%   { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(70px, 95px) scale(0); opacity: 0; }
+}
+@keyframes particle5 {
+  0%   { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(0, -120px) scale(0); opacity: 0; }
+}
+@keyframes particle6 {
+  0%   { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(100px, 20px) scale(0); opacity: 0; }
+}
+@keyframes particle7 {
+  0%   { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(-95px, 30px) scale(0); opacity: 0; }
+}
+@keyframes particle8 {
+  0%   { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(40px, -105px) scale(0); opacity: 0; }
+}
+
+.spinning {
+  animation: popBounce 0.6s cubic-bezier(0.36, 0.07, 0.19, 0.97) forwards;
+}
+
+/* Ring de luz */
+.lightRing {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-full);
+  border: 3px solid var(--color-accent-primary);
+  box-shadow: 0 0 20px var(--color-accent-primary);
+  pointer-events: none;
+  animation: lightRing 0.6s ease-out forwards;
+}
+
+/* Partículas — pequeños círculos brillantes */
+.particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-accent-primary);
+  box-shadow: 0 0 8px var(--color-accent-primary);
+  pointer-events: none;
+  top: 50%;
+  left: 50%;
+  margin: -4px 0 0 -4px;
+}
+
+.particle:nth-child(1) { animation: particle1 0.75s ease-out forwards; }
+.particle:nth-child(2) { animation: particle2 0.75s ease-out forwards; }
+.particle:nth-child(3) { animation: particle3 0.75s ease-out forwards; }
+.particle:nth-child(4) { animation: particle4 0.75s ease-out forwards; }
+.particle:nth-child(5) { animation: particle5 0.75s ease-out forwards; }
+.particle:nth-child(6) { animation: particle6 0.75s ease-out forwards; }
+.particle:nth-child(7) { animation: particle7 0.75s ease-out forwards; }
+.particle:nth-child(8) { animation: particle8 0.75s ease-out forwards; background: rgba(59, 130, 246, 0.9); box-shadow: 0 0 8px rgba(59, 130, 246, 0.9); }
 
 .photo {
   width: 100%;

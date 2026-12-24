@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import SocialLinks from '../../components/SocialLinks/SocialLinks';
 import useIntersectionObserver from '../../hooks/useIntersectionObserver';
 import styles from './Hero.module.css';
@@ -42,7 +42,7 @@ function HeroDecoration() {
       {/* Radial gradient blobs */}
       <rect width="100%" height="100%" fill="url(#grad-cyan)" />
       <rect width="100%" height="100%" fill="url(#grad-blue)" />
-      
+
     </svg>
   );
 }
@@ -50,6 +50,11 @@ function HeroDecoration() {
 function Hero() {
   const sectionRef = useRef(null);
   const isVisible = useIntersectionObserver(sectionRef, { threshold: 0.1 });
+  const [spinning, setSpinning] = useState(false);
+
+  function handleCoinSpin() {
+    if (!spinning) setSpinning(true);
+  }
 
   return (
     <section
@@ -112,7 +117,29 @@ function Hero() {
 
         {/* ── Photo Column ── */}
         <div className={styles.photoColumn}>
-          <div className={styles.photoFrame}>
+          {/* Ring de luz + partículas — solo durante la animación */}
+          {spinning && (
+            <>
+              <div className={styles.lightRing} aria-hidden="true" />
+              <div className={styles.particle} aria-hidden="true" />
+              <div className={styles.particle} aria-hidden="true" />
+              <div className={styles.particle} aria-hidden="true" />
+              <div className={styles.particle} aria-hidden="true" />
+              <div className={styles.particle} aria-hidden="true" />
+              <div className={styles.particle} aria-hidden="true" />
+              <div className={styles.particle} aria-hidden="true" />
+              <div className={styles.particle} aria-hidden="true" />
+            </>
+          )}
+          <div
+            className={`${styles.photoFrame}${spinning ? ` ${styles.spinning}` : ''}`}
+            onClick={handleCoinSpin}
+            onAnimationEnd={() => setSpinning(false)}
+            role="button"
+            tabIndex={0}
+            aria-label="Efecto de levitación en foto"
+            onKeyDown={(e) => e.key === 'Enter' && handleCoinSpin()}
+          >
             {PHOTO_SRC ? (
               <img
                 src={PHOTO_SRC}
