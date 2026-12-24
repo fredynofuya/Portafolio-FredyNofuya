@@ -1,13 +1,16 @@
 import { useRef } from 'react';
-import { experience } from '../../data/experience.js';
 import ExperienceCard from '../../components/ExperienceCard/ExperienceCard.jsx';
 import SectionTitle from '../../components/SectionTitle/SectionTitle.jsx';
 import useIntersectionObserver from '../../hooks/useIntersectionObserver.js';
+import { useLang } from '../../context/LanguageContext.jsx';
+import { t } from '../../data/translations.js';
 import styles from './Experience.module.css';
 
 function Experience() {
   const sectionRef = useRef(null);
   const isVisible = useIntersectionObserver(sectionRef);
+  const { lang } = useLang();
+  const ex = t.experience;
 
   return (
     <section
@@ -19,11 +22,11 @@ function Experience() {
       <div className={styles.container}>
         <SectionTitle
           id="experience-title"
-          title="Experiencia"
-          subtitle="Mi trayectoria profesional"
+          title={ex.title[lang]}
+          subtitle={ex.subtitle[lang]}
         />
         <div className={styles.timeline}>
-          {experience.map((entry, idx) => (
+          {ex.entries[lang].map((entry, idx) => (
             <ExperienceCard key={idx} entry={entry} />
           ))}
         </div>

@@ -1,45 +1,32 @@
 import { useState, useEffect, useCallback } from 'react';
 import useScrollSpy from '../../hooks/useScrollSpy';
+import { useLang } from '../../context/LanguageContext.jsx';
+import { t } from '../../data/translations.js';
 import styles from './Navbar.module.css';
-// Vite resolves this import at build time, producing a hashed URL that works in production.
-// Place the actual PDF at src/assets/cv/fredy-nofuya-cv.pdf to enable the download.
 import cvFile from '../../assets/cv/fredy-nofuya-cv.pdf';
 
-const NAV_LINKS = [
-  { href: '#inicio',      label: 'Inicio' },
-  { href: '#sobre-mi',    label: 'Sobre mí' },
-  { href: '#habilidades', label: 'Habilidades' },
-  { href: '#experiencia', label: 'Experiencia' },
-  { href: '#proyectos',   label: 'Proyectos' },
-  { href: '#educacion',   label: 'Educación' },
-  { href: '#contacto',    label: 'Contacto' },
-];
-
-const SECTION_IDS = NAV_LINKS.map((l) => l.href.slice(1));
+const SECTION_IDS = ['inicio', 'sobre-mi', 'habilidades', 'experiencia', 'proyectos', 'educacion', 'contacto'];
+const HREFS       = ['#inicio', '#sobre-mi', '#habilidades', '#experiencia', '#proyectos', '#educacion', '#contacto'];
 
 function Navbar() {
+  const { lang, toggle } = useLang();
+  const labels = t.nav[lang];
+
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const activeId = useScrollSpy(SECTION_IDS, 80);
 
-  // Track scroll to apply backdrop-blur background
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10);
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close mobile menu on Escape key
   const handleKeyDown = useCallback(
-    (e) => {
-      if (e.key === 'Escape' && menuOpen) {
-        setMenuOpen(false);
-      }
-    },
+    (e) => { if (e.key === 'Escape' && menuOpen) setMenuOpen(false); },
     [menuOpen],
   );
 
-  // Close mobile menu when a link is clicked
   const handleLinkClick = () => setMenuOpen(false);
 
   return (
@@ -53,34 +40,43 @@ function Navbar() {
           FANG
         </a>
 
-        {/* Desktop nav links */}
+        {/* Desktop nav */}
         <nav className={styles.nav} aria-label="Navegación principal">
           <ul className={styles.navList}>
-            {NAV_LINKS.map(({ href, label }) => (
+            {HREFS.map((href, i) => (
               <li key={href}>
                 <a
                   href={href}
-                  className={`${styles.navLink} ${
-                    activeId === href.slice(1) ? styles.active : ''
-                  }`}
+                  className={`${styles.navLink} ${activeId === href.slice(1) ? styles.active : ''}`}
                 >
-                  {label}
+                  {labels[i]}
                 </a>
               </li>
             ))}
           </ul>
         </nav>
 
-        {/* Desktop CV download button */}
-        <a
-          href={cvFile}
-          download
-          className={styles.cvButtonDesktop}
-        >
-          Descargar CV
-        </a>
+        {/* Right controls */}
+        <div className={styles.controls}>
+          {/* Language toggle */}
+          <button
+            className={styles.langToggle}
+            onClick={toggle}
+            aria-label={lang === 'es' ? 'Switch to English' : 'Cambiar a Español'}
+            type="button"
+          >
+            <span className={lang === 'es' ? styles.langActive : styles.langInactive}>ESP</span>
+            <span className={styles.langDivider}>|</span>
+            <span className={lang === 'en' ? styles.langActive : styles.langInactive}>ENG</span>
+          </button>
 
-        {/* Hamburger button (mobile only) */}
+          {/* CV download */}
+          <a href={cvFile} download className={styles.cvButtonDesktop}>
+            {t.downloadCV[lang]}
+          </a>
+        </div>
+
+        {/* Hamburger (mobile) */}
         <button
           className={`${styles.hamburger} ${menuOpen ? styles.hamburgerOpen : ''}`}
           onClick={() => setMenuOpen((prev) => !prev)}
@@ -95,7 +91,7 @@ function Navbar() {
         </button>
       </div>
 
-      {/* Mobile slide-down menu */}
+      {/* Mobile menu */}
       <div
         id="mobile-menu"
         className={`${styles.mobileMenu} ${menuOpen ? styles.mobileMenuOpen : ''}`}
@@ -103,27 +99,40 @@ function Navbar() {
       >
         <nav aria-label="Navegación móvil">
           <ul className={styles.mobileNavList}>
-            {NAV_LINKS.map(({ href, label }) => (
+            {HREFS.map((href, i) => (
               <li key={href}>
                 <a
                   href={href}
-                  className={`${styles.mobileNavLink} ${
-                    activeId === href.slice(1) ? styles.active : ''
-                  }`}
+                  className={`${styles.mobileNavLink} ${activeId === href.slice(1) ? styles.active : ''}`}
                   onClick={handleLinkClick}
                 >
-                  {label}
+                  {labels[i]}
                 </a>
               </li>
             ))}
           </ul>
+
+          {/* Language toggle (mobile) */}
+          <div className={styles.mobileLangRow}>
+            <button
+              className={styles.langToggle}
+              onClick={toggle}
+              aria-label={lang === 'es' ? 'Switch to English' : 'Cambiar a Español'}
+              type="button"
+            >
+              <span className={lang === 'es' ? styles.langActive : styles.langInactive}>ESP</span>
+              <span className={styles.langDivider}>|</span>
+              <span className={lang === 'en' ? styles.langActive : styles.langInactive}>ENG</span>
+            </button>
+          </div>
+
           <a
             href={cvFile}
             download
             className={styles.cvButtonMobile}
             onClick={handleLinkClick}
           >
-            Descargar CV
+            {t.downloadCV[lang]}
           </a>
         </nav>
       </div>

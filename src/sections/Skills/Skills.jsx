@@ -3,11 +3,14 @@ import { skills } from '../../data/skills.js';
 import SkillCard from '../../components/SkillCard/SkillCard.jsx';
 import SectionTitle from '../../components/SectionTitle/SectionTitle.jsx';
 import useIntersectionObserver from '../../hooks/useIntersectionObserver.js';
+import { useLang } from '../../context/LanguageContext.jsx';
+import { t } from '../../data/translations.js';
 import styles from './Skills.module.css';
 
 function Skills() {
   const sectionRef = useRef(null);
   const isVisible = useIntersectionObserver(sectionRef, { threshold: 0.05 });
+  const { lang } = useLang();
 
   return (
     <section
@@ -17,7 +20,7 @@ function Skills() {
       className={`section-animate${isVisible ? ' visible' : ''}`}
     >
       <div className={styles.container}>
-        <SectionTitle title="Habilidades" id="skills-title" />
+        <SectionTitle title={t.skills.title[lang]} id="skills-title" />
 
         <div className={styles.groups}>
           {skills.map(({ category, categoryIcon: CatIcon, items }, groupIndex) => (
@@ -26,7 +29,6 @@ function Skills() {
               className={styles.group}
               style={{ '--group-delay': `${groupIndex * 80}ms` }}
             >
-              {/* Encabezado de categoría */}
               <div className={styles.categoryHeader}>
                 <span className={styles.categoryIconWrap} aria-hidden="true">
                   <CatIcon className={styles.categoryIcon} />
@@ -34,7 +36,6 @@ function Skills() {
                 <h3 className={styles.categoryHeading}>{category}</h3>
               </div>
 
-              {/* Grid de skills — solo se anima cuando la sección es visible */}
               <div className={styles.chipRow}>
                 {isVisible &&
                   items.map((item, i) => (

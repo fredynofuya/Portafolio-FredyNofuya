@@ -1,11 +1,15 @@
 import { useRef } from 'react';
 import SectionTitle from '../../components/SectionTitle/SectionTitle';
 import useIntersectionObserver from '../../hooks/useIntersectionObserver';
+import { useLang } from '../../context/LanguageContext.jsx';
+import { t } from '../../data/translations.js';
 import styles from './About.module.css';
 
 function About() {
   const ref = useRef(null);
   const isVisible = useIntersectionObserver(ref, { threshold: 0.1 });
+  const { lang } = useLang();
+  const a = t.about;
 
   return (
     <section
@@ -15,30 +19,21 @@ function About() {
       aria-labelledby="about-title"
     >
       <div className={styles.container}>
-        <SectionTitle id="about-title" title="Sobre Mí" />
+        <SectionTitle id="about-title" title={a.title[lang]} />
 
         <div className={styles.content}>
-          <p className={styles.paragraph}>
-            Soy <strong>Bioingeniero</strong>, con formación técnica
-            en procesamiento de pruebas de software <strong>QA</strong> y <strong>Desarrollo 
-            de Software</strong>. 
-          </p>
-
-          <p className={styles.paragraph}>
-            Cuento con experiencia práctica desarrollando aplicaciones web{' '}
-            <strong>full stack</strong> con <strong>React</strong>,{' '}
-            <strong>SpringBot</strong> y <strong>Java</strong>, gestión de bases de
-            datos relacionales y no relacionales, e integración de sistemas{' '}
-            <strong>IoT</strong>. He trabajado con{' '}
-            <strong>Sumimedical SAS</strong> desarrollando software médico a medida.
-          </p>
-
-          <p className={styles.paragraph}>
-            Me apasiona aprender nuevas tecnologías y aplicarlas para resolver
-            problemas reales. Manejo el inglés a nivel <strong>B2</strong>, lo que me
-            permite colaborar en entornos internacionales y acceder a documentación
-            técnica actualizada.
-          </p>
+          <p
+            className={styles.paragraph}
+            dangerouslySetInnerHTML={{ __html: a.p1[lang] }}
+          />
+          <p
+            className={styles.paragraph}
+            dangerouslySetInnerHTML={{ __html: a.p2[lang] }}
+          />
+          <p
+            className={styles.paragraph}
+            dangerouslySetInnerHTML={{ __html: a.p3[lang] }}
+          />
         </div>
       </div>
     </section>
