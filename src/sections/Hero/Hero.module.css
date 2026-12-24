@@ -134,34 +134,110 @@
   gap: var(--space-6);
 }
 
+/* Wrapper para contener el anillo animado */
 .photoFrame {
   position: relative;
-  width: 300px;
-  height: 300px;
-  border-radius: var(--radius-full);
-  /* Accent ring with a 4 px gap between frame and ring */
-  outline: 2px solid var(--color-accent-primary);
-  outline-offset: 6px;
-  /* Subtle glow */
-  box-shadow:
-    0 0 0 6px rgba(22, 184, 196, 0.08),
-    var(--shadow-card);
-  overflow: hidden;
+  width: 320px;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
 }
 
+/* Anillo animado con onda rotante - principal */
+.photoFrame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-full);
+  background: conic-gradient(
+    from 0deg,
+    transparent 0%,
+    transparent 65%,
+    rgba(22, 184, 196, 0.3) 78%,
+    var(--color-accent-primary) 85%,
+    rgba(22, 184, 196, 0.3) 92%,
+    transparent 100%
+  );
+  animation: photoWave 8s linear infinite;
+  padding: 3px;
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* Ondulaciones que simulan ondas de sonido */
+.photoFrame::after {
+  content: '';
+  position: absolute;
+  inset: -15px;
+  border-radius: var(--radius-full);
+  border: 2px solid transparent;
+  border-top-color: rgba(22, 184, 196, 0.4);
+  border-right-color: rgba(22, 184, 196, 0.2);
+  animation: soundWave 8s linear infinite;
+  opacity: 0;
+}
+
+@keyframes photoWave {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes soundWave {
+  0% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.6;
+  }
+  40% {
+    transform: scale(1.15) rotate(45deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1) rotate(180deg);
+    opacity: 0;
+  }
+  60% {
+    opacity: 0.6;
+  }
+  90% {
+    transform: scale(1.15) rotate(225deg);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1) rotate(360deg);
+    opacity: 0;
+  }
+}
+
 .photo {
-  width: 100%;
-  height: 100%;
+  position: relative;
+  width: 300px;
+  height: 300px;
   object-fit: cover;
   border-radius: var(--radius-full);
   display: block;
+  z-index: 10;
+  box-shadow:
+    0 0 0 8px rgba(22, 184, 196, 0.08),
+    var(--shadow-card);
 }
 
 /* Gradient placeholder when no photo is available */
 .photoPlaceholder {
-  width: 100%;
-  height: 100%;
+  position: relative;
+  width: 300px;
+  height: 300px;
   background: linear-gradient(
     135deg,
     var(--color-bg-elevated) 0%,
@@ -169,6 +245,10 @@
     rgba(59, 130, 246, 0.2) 100%
   );
   border-radius: var(--radius-full);
+  z-index: 10;
+  box-shadow:
+    0 0 0 8px rgba(22, 184, 196, 0.08),
+    var(--shadow-card);
 }
 
 /* ── Credentials Row ── */
@@ -215,6 +295,12 @@
   }
 
   .photoFrame {
+    width: 260px;
+    height: 260px;
+  }
+
+  .photo,
+  .photoPlaceholder {
     width: 240px;
     height: 240px;
   }
@@ -248,6 +334,12 @@
   }
 
   .photoFrame {
+    width: 240px;
+    height: 240px;
+  }
+
+  .photo,
+  .photoPlaceholder {
     width: 220px;
     height: 220px;
   }

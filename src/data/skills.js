@@ -27,8 +27,9 @@ export const skills = [
       { name: 'React',        icon: SiReact,       color: '#61DAFB' },
       { name: 'HTML5',        icon: SiHtml5,       color: '#E34F26' },
       { name: 'CSS3',         icon: SiCss3,        color: '#1572B6' },
-      { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#06B6D4' },
       { name: 'Vite',         icon: SiVite,        color: '#646CFF' },
+      { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#06B6D4' },
+      
     ],
   },
   {
@@ -49,8 +50,9 @@ export const skills = [
       { name: 'MongoDB',     icon: SiMongodb,    color: '#47A248' },
       { name: 'MySQL',       icon: SiMysql,      color: '#4479A1' },
       { name: 'Firebase',    icon: SiFirebase,   color: '#FFCA28' },
-      { name: 'AWS Amplify', icon: SiAwsamplify, color: '#FF9900' },
       { name: 'Supabase',    icon: SiSupabase,   color: '#3ECF8E' },
+      { name: 'AWS Amplify', icon: SiAwsamplify, color: '#FF9900' },
+      
     ],
   },
   {
