@@ -1,9 +1,14 @@
+/* ───────────────────────────────────────────
+   Skills Section
+─────────────────────────────────────────── */
+
 .container {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: var(--space-20) var(--space-6);
 }
 
+/* Stack de grupos */
 .groups {
   display: flex;
   flex-direction: column;
@@ -11,18 +16,67 @@
   margin-top: var(--space-10);
 }
 
+/* Tarjeta de grupo — sin borde exterior */
 .group {
-  /* intentionally unstyled — heading + chip row stack naturally */
+  padding: var(--space-2) 0;
+
+  /* Entrada del grupo */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: groupIn 0.45s ease forwards;
+  animation-delay: var(--group-delay, 0ms);
+  animation-play-state: paused;
+}
+
+/* La sección se vuelve visible via section-animate + visible */
+:global(.section-animate.visible) .group {
+  animation-play-state: running;
+}
+
+@keyframes groupIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.group:hover {
+  /* sin efecto hover en el wrapper */
+}
+
+/* ── Encabezado de categoría ── */
+.categoryHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.categoryIconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--color-accent-primary) 12%, transparent);
+  flex-shrink: 0;
+}
+
+.categoryIcon {
+  font-size: 1.1rem;
+  color: var(--color-accent-primary);
 }
 
 .categoryHeading {
   font-family: var(--font-heading);
-  font-size: var(--text-xl);
+  font-size: var(--text-lg);
   font-weight: 600;
-  color: var(--color-accent-primary);
-  margin-bottom: var(--space-4);
+  color: var(--color-text-primary);
+  margin: 0;
 }
 
+/* ── Grid de skill cards ── */
 .chipRow {
   display: flex;
   flex-wrap: wrap;
@@ -40,5 +94,9 @@
 @media (max-width: 767px) {
   .container {
     padding: var(--space-12) var(--space-4);
+  }
+
+  .chipRow {
+    gap: var(--space-2);
   }
 }

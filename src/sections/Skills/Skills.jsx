@@ -7,7 +7,7 @@ import styles from './Skills.module.css';
 
 function Skills() {
   const sectionRef = useRef(null);
-  const isVisible = useIntersectionObserver(sectionRef);
+  const isVisible = useIntersectionObserver(sectionRef, { threshold: 0.05 });
 
   return (
     <section
@@ -20,13 +20,32 @@ function Skills() {
         <SectionTitle title="Habilidades" id="skills-title" />
 
         <div className={styles.groups}>
-          {skills.map(({ category, items }) => (
-            <div key={category} className={styles.group}>
-              <h3 className={styles.categoryHeading}>{category}</h3>
+          {skills.map(({ category, categoryIcon: CatIcon, items }, groupIndex) => (
+            <div
+              key={category}
+              className={styles.group}
+              style={{ '--group-delay': `${groupIndex * 80}ms` }}
+            >
+              {/* Encabezado de categoría */}
+              <div className={styles.categoryHeader}>
+                <span className={styles.categoryIconWrap} aria-hidden="true">
+                  <CatIcon className={styles.categoryIcon} />
+                </span>
+                <h3 className={styles.categoryHeading}>{category}</h3>
+              </div>
+
+              {/* Grid de skills — solo se anima cuando la sección es visible */}
               <div className={styles.chipRow}>
-                {items.map((item) => (
-                  <SkillCard key={item} name={item} />
-                ))}
+                {isVisible &&
+                  items.map((item, i) => (
+                    <SkillCard
+                      key={item.name}
+                      name={item.name}
+                      icon={item.icon}
+                      color={item.color}
+                      index={groupIndex * items.length + i}
+                    />
+                  ))}
               </div>
             </div>
           ))}

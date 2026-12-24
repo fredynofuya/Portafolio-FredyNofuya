@@ -1,22 +1,68 @@
+import {
+  SiPython, SiJavascript, SiMysql, SiCplusplus,
+  SiReact, SiHtml5, SiCss3, SiTailwindcss, SiVite,
+  SiNodedotjs, SiExpress, SiSpringboot, SiApachemaven,
+  SiMongodb, SiFirebase, SiAwsamplify, SiSupabase,
+  SiGit, SiGithub, SiDocker, SiArduino, SiEspressif,
+} from 'react-icons/si';
+import { FaDatabase, FaServer, FaMicrochip, FaCode, FaJava } from 'react-icons/fa';
+import { VscTools } from 'react-icons/vsc';
+
 export const skills = [
   {
     category: 'Lenguajes de Programación',
-    items: ['Python', 'JavaScript', 'SQL', 'C/C++', 'Java'],
+    categoryIcon: FaCode,
+    items: [
+      { name: 'Python',     icon: SiPython,     color: '#3776AB' },
+      { name: 'JavaScript', icon: SiJavascript, color: '#F7DF1E' },
+      { name: 'SQL',        icon: FaDatabase,   color: '#00758F' },
+      { name: 'C/C++',      icon: SiCplusplus,  color: '#00599C' },
+      { name: 'Java',       icon: FaJava,       color: '#ED8B00' },
+    ],
   },
   {
     category: 'Frontend',
-    items: ['React', 'HTML5', 'CSS3', 'Tailwind CSS', 'Vite'],
+    categoryIcon: SiHtml5,
+    items: [
+      { name: 'React',        icon: SiReact,       color: '#61DAFB' },
+      { name: 'HTML5',        icon: SiHtml5,       color: '#E34F26' },
+      { name: 'CSS3',         icon: SiCss3,        color: '#1572B6' },
+      { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#06B6D4' },
+      { name: 'Vite',         icon: SiVite,        color: '#646CFF' },
+    ],
   },
   {
     category: 'Backend',
-    items: ['Node.js', 'Express', 'SpringBot', 'Maven', 'REST APIs'],
+    categoryIcon: FaServer,
+    items: [
+      { name: 'Node.js',     icon: SiNodedotjs,   color: '#68A063' },
+      { name: 'Express',     icon: SiExpress,     color: '#CCCCCC' },
+      { name: 'Spring Boot', icon: SiSpringboot,  color: '#6DB33F' },
+      { name: 'Maven',       icon: SiApachemaven, color: '#C71A36' },
+      { name: 'REST APIs',   icon: FaServer,      color: '#FF6C37' },
+    ],
   },
   {
     category: 'Bases de Datos & Cloud',
-    items: ['MongoDB', 'MySQL', 'Firebase', 'AWS Amplify', 'Supabase'],
+    categoryIcon: FaDatabase,
+    items: [
+      { name: 'MongoDB',     icon: SiMongodb,    color: '#47A248' },
+      { name: 'MySQL',       icon: SiMysql,      color: '#4479A1' },
+      { name: 'Firebase',    icon: SiFirebase,   color: '#FFCA28' },
+      { name: 'AWS Amplify', icon: SiAwsamplify, color: '#FF9900' },
+      { name: 'Supabase',    icon: SiSupabase,   color: '#3ECF8E' },
+    ],
   },
   {
     category: 'Herramientas & Otros',
-    items: ['Git', 'GitHub', 'Docker', 'Arduino', 'Esp32', 'MATLAB'],
+    categoryIcon: VscTools,
+    items: [
+      { name: 'Git',    icon: SiGit,       color: '#F05032' },
+      { name: 'GitHub', icon: SiGithub,    color: '#E6EDF3' },
+      { name: 'Docker', icon: SiDocker,    color: '#2496ED' },
+      { name: 'Arduino',icon: SiArduino,   color: '#00979D' },
+      { name: 'ESP32',  icon: SiEspressif, color: '#E7352C' },
+      { name: 'MATLAB', icon: FaMicrochip, color: '#0076A8' },
+    ],
   },
 ];
