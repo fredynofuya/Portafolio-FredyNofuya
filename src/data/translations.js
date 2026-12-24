@@ -153,9 +153,9 @@ export const t = {
         { institution: 'Institución Educativa PIO XII',    degree: 'Bachiller',                                    year: '2011' },
       ],
       en: [
-        { institution: 'Servicio Nacional de Aprendizaje', degree: 'Software Testing Technician',  year: '2026' },
-        { institution: 'Universidad de Antioquia',         degree: 'Bioengineer',                   year: '2025' },
-        { institution: 'Institución Educativa PIO XII',    degree: 'High School Diploma',           year: '2011' },
+        { institution: 'National Learning Service', degree: 'Software Testing Technician',  year: '2026' },
+        { institution: 'University of Antioquia',         degree: 'Bioengineer',                   year: '2025' },
+        { institution: 'PIO XII Educational Institution',    degree: 'High School Diploma',           year: '2011' },
       ],
     },
     certifications: {
@@ -164,7 +164,7 @@ export const t = {
         { institution: 'Facultad de Ingeniería UdeA & Ubicua Technology', degree: 'Lenguaje de Programación Javascript Componente completo',       year: '2026' },
       ],
       en: [
-        { institution: 'ESUMER University',                             degree: 'Applied AI and Process Automation with Generative AI',             year: '2026' },
+        { institution: 'ESUMER University Institution',                             degree: 'Applied AI and Process Automation with Generative AI',             year: '2026' },
         { institution: 'UdeA Engineering Faculty & Ubicua Technology',  degree: 'JavaScript Programming Language – Full Component',                year: '2026' },
       ],
     },

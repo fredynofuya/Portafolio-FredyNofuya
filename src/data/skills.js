@@ -10,7 +10,8 @@ import { VscTools } from 'react-icons/vsc';
 
 export const skills = [
   {
-    category: 'Lenguajes de Programación',
+    category:    'Lenguajes de Programación',
+    category_en: 'Programming Languages',
     categoryIcon: FaCode,
     items: [
       { name: 'Python',     icon: SiPython,     color: '#3776AB' },
@@ -21,7 +22,8 @@ export const skills = [
     ],
   },
   {
-    category: 'Frontend',
+    category:    'Frontend',
+    category_en: 'Frontend',
     categoryIcon: SiHtml5,
     items: [
       { name: 'React',        icon: SiReact,       color: '#61DAFB' },
@@ -33,7 +35,8 @@ export const skills = [
     ],
   },
   {
-    category: 'Backend',
+    category:    'Backend',
+    category_en: 'Backend',
     categoryIcon: FaServer,
     items: [
       { name: 'Node.js',     icon: SiNodedotjs,   color: '#68A063' },
@@ -44,7 +47,8 @@ export const skills = [
     ],
   },
   {
-    category: 'Bases de Datos & Cloud',
+    category:    'Bases de Datos & Nube',
+    category_en: 'Databases & Cloud',
     categoryIcon: FaDatabase,
     items: [
       { name: 'MongoDB',     icon: SiMongodb,    color: '#47A248' },
@@ -56,7 +60,8 @@ export const skills = [
     ],
   },
   {
-    category: 'Herramientas & Otros',
+    category:    'Herramientas & Otros',
+    category_en: 'Tools & Others',
     categoryIcon: VscTools,
     items: [
       { name: 'Git',    icon: SiGit,       color: '#F05032' },

@@ -23,7 +23,7 @@ function Skills() {
         <SectionTitle title={t.skills.title[lang]} id="skills-title" />
 
         <div className={styles.groups}>
-          {skills.map(({ category, categoryIcon: CatIcon, items }, groupIndex) => (
+          {skills.map(({ category, category_en, categoryIcon: CatIcon, items }, groupIndex) => (
             <div
               key={category}
               className={styles.group}
@@ -33,7 +33,9 @@ function Skills() {
                 <span className={styles.categoryIconWrap} aria-hidden="true">
                   <CatIcon className={styles.categoryIcon} />
                 </span>
-                <h3 className={styles.categoryHeading}>{category}</h3>
+                <h3 className={styles.categoryHeading}>
+                  {lang === 'en' ? category_en : category}
+                </h3>
               </div>
 
               <div className={styles.chipRow}>
