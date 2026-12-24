@@ -13,7 +13,8 @@ export const t = {
       es: 'Combino conocimiento en salud con ingeniería de software moderna para construir soluciones digitales con impacto. Apasionado por el código limpio, las interfaces intuitivas y la tecnología que mejora vidas.',
       en: 'Combining healthcare knowledge with modern software engineering to build meaningful digital solutions. Passionate about clean code, intuitive interfaces, and technology that improves lives.',
     },
-    cta:         { es: 'Ver proyectos', en: 'View projects' },
+    cta:        { es: 'Ver proyectos', en: 'View projects' },
+    ctaContact: { es: 'Contáctame',   en: 'Contact me' },
   },
 
   /* ── About ── */

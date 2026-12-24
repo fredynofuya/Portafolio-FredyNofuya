@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import { FaRocket, FaEnvelope } from 'react-icons/fa';
 import SocialLinks from '../../components/SocialLinks/SocialLinks';
 import useIntersectionObserver from '../../hooks/useIntersectionObserver';
 import { useLang } from '../../context/LanguageContext.jsx';
@@ -66,10 +67,12 @@ function Hero() {
 
           <div className={styles.cta}>
             <a href="#proyectos" className={styles.btnPrimary}>
+              <FaRocket className={styles.btnIcon} aria-hidden="true" />
               {h.cta[lang]}
             </a>
-            <a href={cvFile} download className={styles.btnOutline}>
-              {t.downloadCV[lang]}
+            <a href="#contacto" className={styles.btnOutline}>
+              <FaEnvelope className={styles.btnIcon} aria-hidden="true" />
+              {h.ctaContact[lang]}
             </a>
           </div>
 

@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
+import { FiDownload } from 'react-icons/fi';
 import useScrollSpy from '../../hooks/useScrollSpy';
 import { useLang } from '../../context/LanguageContext.jsx';
 import { t } from '../../data/translations.js';
@@ -72,6 +73,7 @@ function Navbar() {
 
           {/* CV download */}
           <a href={cvFile} download className={styles.cvButtonDesktop}>
+            <FiDownload aria-hidden="true" />
             {t.downloadCV[lang]}
           </a>
         </div>
@@ -132,6 +134,7 @@ function Navbar() {
             className={styles.cvButtonMobile}
             onClick={handleLinkClick}
           >
+            <FiDownload aria-hidden="true" />
             {t.downloadCV[lang]}
           </a>
         </nav>
