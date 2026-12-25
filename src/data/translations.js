@@ -26,7 +26,7 @@ export const t = {
     },
     p2: {
       es: 'Cuento con experiencia práctica desarrollando aplicaciones web <strong>full stack</strong> con <strong>React</strong>, <strong>SpringBoot</strong> y <strong>Java</strong>, gestión de bases de datos relacionales y no relacionales, e integración de sistemas <strong>IoT</strong>. He trabajado con <strong>Sumimedical SAS</strong> desarrollando software médico a medida.',
-      en: 'I have hands-on experience building <strong>full stack</strong> web applications with <strong>React</strong>, <strong>Spring Boot</strong> and <strong>Java</strong>, managing relational and non-relational databases, and integrating <strong>IoT</strong> systems. I worked with <strong>Sumimedical SAS</strong> developing custom medical software.',
+      en: 'I have hands-on experience building <strong>full stack</strong> web applications with <strong>React</strong>, <strong>Spring Boot</strong>, <strong>Javascript</strong> and <strong>Java</strong>, managing relational and non-relational databases, and integrating <strong>IoT</strong> systems. I worked with <strong>Sumimedical SAS</strong> developing custom medical software.',
     },
     p3: {
       es: 'Me apasiona aprender nuevas tecnologías y aplicarlas para resolver problemas reales. Manejo el inglés a nivel <strong>B2</strong>, lo que me permite colaborar en entornos internacionales y acceder a documentación técnica actualizada.',
