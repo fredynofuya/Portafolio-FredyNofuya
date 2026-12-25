@@ -25,7 +25,7 @@ export const t = {
       en: 'I am a <strong>Bioengineer</strong> with technical training in software testing <strong>QA</strong> and <strong>Software Development</strong>.',
     },
     p2: {
-      es: 'Cuento con experiencia práctica desarrollando aplicaciones web <strong>full stack</strong> con <strong>React</strong>, <strong>SpringBoot</strong> y <strong>Java</strong>, gestión de bases de datos relacionales y no relacionales, e integración de sistemas <strong>IoT</strong>. He trabajado con <strong>Sumimedical SAS</strong> desarrollando software médico a medida.',
+      es: 'Cuento con experiencia práctica desarrollando aplicaciones web <strong>full stack</strong> con <strong>React</strong>, <strong>SpringBoot</strong>, <strong>Javascript</strong> y <strong>Java</strong>, gestión de bases de datos relacionales y no relacionales, e integración de sistemas <strong>IoT</strong>. He trabajado con <strong>Sumimedical SAS</strong> desarrollando software médico a medida.',
       en: 'I have hands-on experience building <strong>full stack</strong> web applications with <strong>React</strong>, <strong>Spring Boot</strong>, <strong>Javascript</strong> and <strong>Java</strong>, managing relational and non-relational databases, and integrating <strong>IoT</strong> systems. I worked with <strong>Sumimedical SAS</strong> developing custom medical software.',
     },
     p3: {
