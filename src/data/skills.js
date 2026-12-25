@@ -4,8 +4,10 @@ import {
   SiNodedotjs, SiExpress, SiSpringboot, SiApachemaven,
   SiMongodb, SiFirebase, SiAwsamplify, SiSupabase,
   SiGit, SiGithub, SiDocker, SiArduino, SiEspressif,
+  SiClaude, SiOpenai, SiGithubcopilot, SiGooglegemini, SiMake,
 } from 'react-icons/si';
-import { FaDatabase, FaServer, FaMicrochip, FaCode, FaJava } from 'react-icons/fa';
+import { FaDatabase, FaServer, FaMicrochip, FaCode, FaJava, FaBrain, FaRobot } from 'react-icons/fa';
+import { GiWhaleTail } from 'react-icons/gi';
 import { VscTools } from 'react-icons/vsc';
 
 export const skills = [
@@ -56,7 +58,21 @@ export const skills = [
       { name: 'Firebase',    icon: SiFirebase,   color: '#FFCA28' },
       { name: 'Supabase',    icon: SiSupabase,   color: '#3ECF8E' },
       { name: 'AWS Amplify', icon: SiAwsamplify, color: '#FF9900' },
-      
+
+    ],
+  },
+  {
+    category:    'Inteligencia Artificial',
+    category_en: 'Artificial Intelligence',
+    categoryIcon: FaBrain,
+    items: [
+      { name: 'Claude Code',    icon: SiClaude,         color: '#D97757' },
+      { name: 'ChatGPT',        icon: SiOpenai,         color: '#412991' },
+      { name: 'GitHub Copilot', icon: SiGithubcopilot,  color: '#E6EDF3' },
+      { name: 'Kiro',           icon: FaRobot,          color: '#7C3AED' },
+      { name: 'Make',           icon: SiMake,           color: '#6D00CC' },
+      { name: 'Gemini',         icon: SiGooglegemini,   color: '#8E75B2' },
+      { name: 'DeepSeek',      icon: GiWhaleTail,       color: '#4D6BFE' },
     ],
   },
   {
